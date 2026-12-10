@@ -26,7 +26,7 @@
 <text x="336" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#e6e9f5" text-anchor="end">10</text></g>
 <g class="in" style="animation-delay:1.12s"><circle cx="28" cy="160" r="3" fill="#8f8ae0"/>
 <text x="42" y="164" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" fill="#aab0cc">stars earned</text>
-<text x="336" y="164" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#e6e9f5" text-anchor="end">2</text></g>
+<text x="336" y="164" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#e6e9f5" text-anchor="end">4</text></g>
 <g class="in" style="animation-delay:1.2999999999999998s"><circle cx="28" cy="184" r="3" fill="#6c74c9"/>
 <text x="42" y="188" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" fill="#aab0cc">repositories</text>
 <text x="336" y="188" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#e6e9f5" text-anchor="end">8</text></g>
